@@ -1,0 +1,205 @@
+{
+  "note": "Trimmed real output of POST /api/design on examples/example_request.json (ViennaRNA 2.7.2); shape and regression reference only.",
+  "request": {
+    "_comment": "Example POST /api/design payload. The target is the CFTR-TGA context from examples/target_sites.json; the target sequence is never edited.",
+    "sequence": "GTTTGCAGAGAAAGACAATATAGTTCTTGGAGAAGGTGGAATCACACTGAGTGGAGGTCAATGAGCAAGAATTTCTTTAGCAAGAGCAGTATACAAAGATGCTGATTTGTATTTATTAGACT",
+    "position": 62,
+    "region": "unknown",
+    "min_arm": 5,
+    "max_arm": 10,
+    "scaffolds": [
+      "ACA19",
+      "ACA36"
+    ],
+    "search_mode": "balanced",
+    "top": 5
+  },
+  "input_length": 122,
+  "target_position_1based": 62,
+  "candidate_count": 121,
+  "usable_candidate_count": 100,
+  "search_summary": {
+    "mode": "balanced",
+    "asymmetric_exact_candidates_evaluated": 72,
+    "wobble_seed_candidates": 8,
+    "wobble_variants_evaluated": 49,
+    "left_arm_lengths": [
+      5,
+      10
+    ],
+    "right_arm_lengths": [
+      5,
+      10
+    ]
+  },
+  "candidates": [
+    {
+      "scaffold": "ACA19",
+      "arm_length_left": 9,
+      "arm_length_right": 9,
+      "arm_length_each_side": 9,
+      "target_guide_window_rna_5to3": "GGAGGUCAAUGAGCAAGAAU",
+      "target_window_positions_1based": [
+        53,
+        72
+      ],
+      "target_sequence_rna_unchanged": "GUUUGCAGAGAAAGACAAUAUAGUUCUUGGAGAAGGUGGAAUCACACUGAGUGGAGGUCAAUGAGCAAGAAUUUCUUUAGCAAGAGCAGUAUACAAAGAUGCUGAUUUGUAUUUAUUAGACU",
+      "target_mfe_structure": ".(((((((((((..........(((((((.......(((..((.(((...)))))..))).....))))))))))))).)))))..((((((......))))))..................",
+      "target_mfe_kcal_mol": -22.2,
+      "guide_left_rna_5to3": "UUGACCUCC",
+      "guide_right_rna_5to3": "AUUCUUGCU",
+      "target_guide_alignment": {
+        "target_left_positions_1based": [
+          53,
+          61
+        ],
+        "target_left_5to3": "GGAGGUCAA",
+        "guide_left_3to5": "CCUCCAGUU",
+        "pair_marks_left": "|||||||||",
+        "target_site_position_1based": 62,
+        "unpaired_target_site": "U",
+        "unpaired_target_neighbor_3prime": "G",
+        "unpaired_target_motif_5to3": "UG",
+        "unpaired_target_positions_1based": [
+          62,
+          63
+        ],
+        "target_right_positions_1based": [
+          64,
+          72
+        ],
+        "target_right_5to3": "AGCAAGAAU",
+        "guide_right_3to5": "UCGUUCUUA",
+        "pair_marks_right": "|||||||||"
+      },
+      "g_u_wobble_pairs_per_pocket": 0,
+      "snoRNA_sequence": "GUGCACAUAUUCUUGCUGACCUGCUUUCUUCUAUGUGAGUAGUGUUUUGACCUCCAUGUGCUAUACAAAUAAUUGAAGGAUUCUUGCUGCAGUAUAACUAUAAAUAGUAAUGCUGCUUGACCUCCCCUUCAGACAAAA",
+      "snoRNA_alphabet": "RNA",
+      "snoRNA_mfe_structure": "..((((((.........(((((((((.(......).)))))).))).........))))))............((((((.........(((((((.((((....)))).))))))).........)))))).......",
+      "snoRNA_mfe_kcal_mol": -35.4,
+      "guide_pocket_1_expected_paired_bases": 0.48,
+      "guide_pocket_2_expected_paired_bases": 0.5,
+      "guide_pocket_mean_expected_paired_bases": 0.49,
+      "guide_pocket_1_expected_paired_fraction": 0.0264,
+      "guide_pocket_2_expected_paired_fraction": 0.0277,
+      "guide_pocket_mean_expected_paired_fraction": 0.0271,
+      "pocket_guide_edge_1_sequence": "UU",
+      "pocket_guide_edge_1_positions_1based": [
+        17,
+        47
+      ],
+      "pocket_guide_edge_1_unpaired_probability": 0.9952,
+      "pocket_guide_edge_2_sequence": "UU",
+      "pocket_guide_edge_2_positions_1based": [
+        88,
+        117
+      ],
+      "pocket_guide_edge_2_unpaired_probability": 0.999,
+      "guide_open_constrained_structure": "..((((((.........(((((((((.(......).)))))).))).........))))))............((((((.........(((((((.((((....)))).))))))).........)))))).......",
+      "guide_open_constrained_mfe_kcal_mol": -35.4,
+      "guide_open_energy_gap_kcal_mol": 0.0,
+      "hairpin_loops_in_guide_open_fold": 2,
+      "scaffold_fixed_pair_retention": 1.0,
+      "scaffold_reference_fixed_pair_count": 33,
+      "scaffold_retained_fixed_pair_count": 33,
+      "gates": {
+        "two_hairpins_form": true,
+        "pocket1_not_majority_paired": true,
+        "pocket2_not_majority_paired": true,
+        "scaffold_core_structure_retained": true
+      },
+      "usable_by_screen": true,
+      "rank_score_lower_is_better": 0.27298,
+      "target_edits": [],
+      "notes": [
+        "guide 配对碱基数是 ViennaRNA 碱基对概率边际分布的期望值；它允许少数 guide 碱基折回配对，不要求整个口袋同时全开。",
+        "催化中心两侧 guide 端同时未配对概率为次要软排序指标，不单独否决候选。",
+        "‘可用’仅表示通过本项目二级结构筛选，不代表细胞内编辑效率或实验验证。"
+      ]
+    },
+    {
+      "scaffold": "ACA19",
+      "arm_length_left": 10,
+      "arm_length_right": 10,
+      "arm_length_each_side": 10,
+      "target_guide_window_rna_5to3": "UGGAGGUCAAUGAGCAAGAAUU",
+      "target_window_positions_1based": [
+        52,
+        73
+      ],
+      "target_sequence_rna_unchanged": "GUUUGCAGAGAAAGACAAUAUAGUUCUUGGAGAAGGUGGAAUCACACUGAGUGGAGGUCAAUGAGCAAGAAUUUCUUUAGCAAGAGCAGUAUACAAAGAUGCUGAUUUGUAUUUAUUAGACU",
+      "target_mfe_structure": ".(((((((((((..........(((((((.......(((..((.(((...)))))..))).....))))))))))))).)))))..((((((......))))))..................",
+      "target_mfe_kcal_mol": -22.2,
+      "guide_left_rna_5to3": "UUGACCUCCA",
+      "guide_right_rna_5to3": "AAUUCUUGCU",
+      "target_guide_alignment": {
+        "target_left_positions_1based": [
+          52,
+          61
+        ],
+        "target_left_5to3": "UGGAGGUCAA",
+        "guide_left_3to5": "ACCUCCAGUU",
+        "pair_marks_left": "||||||||||",
+        "target_site_position_1based": 62,
+        "unpaired_target_site": "U",
+        "unpaired_target_neighbor_3prime": "G",
+        "unpaired_target_motif_5to3": "UG",
+        "unpaired_target_positions_1based": [
+          62,
+          63
+        ],
+        "target_right_positions_1based": [
+          64,
+          73
+        ],
+        "target_right_5to3": "AGCAAGAAUU",
+        "guide_right_3to5": "UCGUUCUUAA",
+        "pair_marks_right": "||||||||||"
+      },
+      "g_u_wobble_pairs_per_pocket": 0,
+      "snoRNA_sequence": "GUGCACAUAAUUCUUGCUGACCUGCUUUCUUCUAUGUGAGUAGUGUUUUGACCUCCAAUGUGCUAUACAAAUAAUUGAAGGAAUUCUUGCUGCAGUAUAACUAUAAAUAGUAAUGCUGCUUGACCUCCACCUUCAGACAAAA",
+      "snoRNA_alphabet": "RNA",
+      "snoRNA_mfe_structure": "..((((((..........(((((((((.(......).)))))).)))..........))))))............((((((..........(((((((.((((....)))).)))))))..........)))))).......",
+      "snoRNA_mfe_kcal_mol": -35.0,
+      "guide_pocket_1_expected_paired_bases": 0.52,
+      "guide_pocket_2_expected_paired_bases": 0.56,
+      "guide_pocket_mean_expected_paired_bases": 0.54,
+      "guide_pocket_1_expected_paired_fraction": 0.0261,
+      "guide_pocket_2_expected_paired_fraction": 0.0281,
+      "guide_pocket_mean_expected_paired_fraction": 0.0271,
+      "pocket_guide_edge_1_sequence": "UU",
+      "pocket_guide_edge_1_positions_1based": [
+        18,
+        48
+      ],
+      "pocket_guide_edge_1_unpaired_probability": 0.993,
+      "pocket_guide_edge_2_sequence": "UU",
+      "pocket_guide_edge_2_positions_1based": [
+        91,
+        120
+      ],
+      "pocket_guide_edge_2_unpaired_probability": 0.9988,
+      "guide_open_constrained_structure": "..((((((..........(((((((((.(......).)))))).)))..........))))))............((((((..........(((((((.((((....)))).)))))))..........)))))).......",
+      "guide_open_constrained_mfe_kcal_mol": -35.0,
+      "guide_open_energy_gap_kcal_mol": 0.0,
+      "hairpin_loops_in_guide_open_fold": 2,
+      "scaffold_fixed_pair_retention": 1.0,
+      "scaffold_reference_fixed_pair_count": 33,
+      "scaffold_retained_fixed_pair_count": 33,
+      "gates": {
+        "two_hairpins_form": true,
+        "pocket1_not_majority_paired": true,
+        "pocket2_not_majority_paired": true,
+        "scaffold_core_structure_retained": true
+      },
+      "usable_by_screen": true,
+      "rank_score_lower_is_better": 0.27414,
+      "target_edits": [],
+      "notes": [
+        "guide 配对碱基数是 ViennaRNA 碱基对概率边际分布的期望值；它允许少数 guide 碱基折回配对，不要求整个口袋同时全开。",
+        "催化中心两侧 guide 端同时未配对概率为次要软排序指标，不单独否决候选。",
+        "‘可用’仅表示通过本项目二级结构筛选，不代表细胞内编辑效率或实验验证。"
+      ]
+    }
+  ]
+}

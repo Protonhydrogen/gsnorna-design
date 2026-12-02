@@ -1,0 +1,11 @@
+{
+  "_comment": "Example POST /api/design payload. The target is the CFTR-TGA context from examples/target_sites.json; the target sequence is never edited.",
+  "sequence": "GTTTGCAGAGAAAGACAATATAGTTCTTGGAGAAGGTGGAATCACACTGAGTGGAGGTCAATGAGCAAGAATTTCTTTAGCAAGAGCAGTATACAAAGATGCTGATTTGTATTTATTAGACT",
+  "position": 62,
+  "region": "unknown",
+  "min_arm": 5,
+  "max_arm": 10,
+  "scaffolds": ["ACA19", "ACA36"],
+  "search_mode": "balanced",
+  "top": 5
+}

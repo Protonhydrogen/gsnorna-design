@@ -1,0 +1,4 @@
+# Only external dependency: ViennaRNA (provides the `RNA` module).
+# The rest of the project is Python standard library only.
+# Wheels are published for CPython 3.9-3.13 on the major platforms.
+ViennaRNA==2.7.2

@@ -1,0 +1,23 @@
+{
+  "source_note": "121-nt DNA contexts around the first base of a premature stop codon, copied from the public Supplementary Table 1 of Liu et al. 2025 (Nature). Each context is a reporter fragment, not a synthesised transcript.",
+  "targets": [
+    {
+      "name": "CFTR-TGA",
+      "ptc_codon": "TGA",
+      "sequence_dna": "GTTTGCAGAGAAAGACAATATAGTTCTTGGAGAAGGTGGAATCACACTGAGTGGAGGTCAATGAGCAAGAATTTCTTTAGCAAGAGCAGTATACAAAGATGCTGATTTGTATTTATTAGACT",
+      "target_position_in_context_1based": 62
+    },
+    {
+      "name": "LDLR-TAG",
+      "ptc_codon": "TAG",
+      "sequence_dna": "GTACGTGTTCCAGGGCGACAGCAGCCCCTGCAGCGCCTTCGAGTTCCACTGCCTGAGCGGCTAGTGCATCCACAGCAGCTGGAGGTGCGACGGCGGCCCCGACTGCAAGGACAAGAGCGACG",
+      "target_position_in_context_1based": 62
+    },
+    {
+      "name": "P53-TAG",
+      "ptc_codon": "TAG",
+      "sequence_dna": "AGAGGAAGAGAATCTCCGCAAGAAAGGGGAGCCTCACCACGAGCTGCCCCCAGGGAGTACCTAGCGAGCACTGCCCAACAACACCAGCTCCTCTCCCCAGCCAAAGAAGAAACCACTGGATG",
+      "target_position_in_context_1based": 62
+    }
+  ]
+}

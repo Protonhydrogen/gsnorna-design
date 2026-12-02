@@ -1,0 +1,50 @@
+{
+  "name": "dsh-gsnorna-design",
+  "version": "0.1.0",
+  "description": "ACA19 / ACA36 gSnoRNA designer on ViennaRNA, packaged both as a DSH host plugin and as a standalone local web app",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "main": "dsh/index.js",
+  "exports": {
+    ".": "./dsh/index.js",
+    "./client": "./dsh/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "core",
+    "server",
+    "web",
+    "dsh",
+    "examples",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "requirements.txt"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "start": "python server/app.py",
+    "test": "python -m unittest discover -s tests -v"
+  },
+  "keywords": [
+    "gsnorna",
+    "snoRNA",
+    "viennaRNA",
+    "pseudouridine",
+    "rna-design",
+    "dsh-plugin"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
